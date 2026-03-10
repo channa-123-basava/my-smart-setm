@@ -1,0 +1,265 @@
+/* PAGE BACKGROUND GRID */
+
+html, body{
+height:100%;
+margin:0;
+padding:0;
+overflow-x: hidden;
+
+background-color:#f6efe7;
+
+/* checkbox grid background */
+background-image:
+linear-gradient(#d9cfc3 1px, transparent 1px),
+linear-gradient(90deg,#d9cfc3 1px, transparent 1px);
+
+background-size:40px 40px;
+
+font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* STICKERS */
+
+.stickers{
+display:flex;
+align-items:center;
+gap:40px;
+margin-top:35px;
+}
+
+.stickers img{
+object-fit:contain;
+}
+
+
+/* NAVBAR */
+
+.nav-wrapper{
+max-width: 1200px;
+width:100%;
+margin:auto;
+margin-top:30px;
+border:1px solid #333;
+background:white;
+border-radius:20px;
+}
+
+.navbar{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:25px 30px;
+}
+
+.nav-links{
+display:flex;
+align-items:center;
+gap:40px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:#333;
+font-weight:500;
+}
+
+.contact-btn{
+background:#f58220;
+color:white;
+border:none;
+padding:10px 20px;
+font-weight:600;
+cursor:pointer;
+}
+
+
+/* HERO SECTION */
+
+.hero{
+max-width:1200px;
+width: 100%;
+margin:auto;
+margin-top:80px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:40px;
+}
+
+.hero-left{
+max-width:550px;
+}
+
+.tag{
+background:#2f9e44;
+color:white;
+padding:6px 14px;
+font-size:14px;
+display:inline-block;
+margin-bottom:20px;
+}
+
+.hero-left h1{
+font-size:55px;
+line-height:1.1;
+margin-bottom:20px;
+color:#333;
+}
+
+.hero-left p{
+font-size:18px;
+color:#555;
+margin-bottom:25px;
+}
+
+.hero-buttons{
+display:flex;
+gap:20px;
+}
+
+.demo{
+background:#f58220;
+color:white;
+border:none;
+padding:12px 20px;
+font-weight:600;
+cursor:pointer;
+}
+
+.partner{
+border:1px solid black;
+background:white;
+padding:12px 20px;
+cursor:pointer;
+}
+
+
+/* HERO RIGHT SIDE */
+
+.hero-right{
+position:relative;
+width:450px;
+}
+
+.main-img{
+border-radius:20px;
+width:450px;
+height:auto;
+}
+
+
+/* FLOATING LABELS */
+
+.label{
+position:absolute;
+padding:8px 16px;
+border-radius:12px;
+font-size:14px;
+font-weight:500;
+white-space:nowrap;
+}
+
+.after{
+top:-30px;
+left:110px;
+background:#2b79c2;
+color:white;
+}
+
+.iot{
+top:80px;
+left:-95px;
+background:#222;
+color:white;
+}
+
+.robotics{
+bottom:20px;
+left:-85px;
+background:#2b79c2;
+color:white;
+}
+
+.stem{
+bottom:120px;
+right:-80px;
+background:white;
+color:#333;
+box-shadow:0 6px 12px rgba(0,0,0,0.15);
+}
+
+
+/* FLOATING IMAGES */
+
+.floating{
+position:absolute;
+width:70px;
+height:70px;
+border-radius:14px;
+object-fit:cover;
+box-shadow:0 8px 18px rgba(0,0,0,0.15);
+}
+
+/* image positions exactly like Figma */
+
+.img1{
+top:10px;
+right:-110px;
+}
+
+.img2{
+top:110px;
+right:-150px;
+}
+
+.img3{
+top:210px;
+right:-110px;
+}
+
+.img4{
+top:310px;
+right:-150px;
+}
+
+.img5{
+top:410px;
+right:-110px;
+}
+
+
+
+.stats-box{
+width:1800px;
+background:#1f9a4b;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:25px 50px;
+color:white;
+border-radius:0px;
+height: 100px;
+}
+
+.stat{
+flex:1;
+text-align:center;
+}
+
+.stat h2{
+font-size:44px;
+font-weight:700;
+margin-bottom:10px;
+}
+
+.stat p{
+font-size:14px;
+letter-spacing:1px;
+}
+
+.divider{
+width:1px;
+height:70px;
+background:rgba(255,255,255,0.6);
+}
