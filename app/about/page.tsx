@@ -1,17 +1,21 @@
-export default function Home() {
+"use client";
+
+import AboutHero from "../../components/about/AboutHero";
+import OurStory from "../../components/about/OurStory";
+import VisionMission from "../../components/about/Visionmission";
+import WhyStem from "../../components/about/Whystem";
+import TeamMembers from "../../components/about/Teammembers";
+import CtaBanner from "../../components/about/Ctabanner";
+
+export default function AboutPage() {
   return (
-    <div className="site-container">
-
-      <div className="pt-20 px-16">
-        <h1 className="text-6xl font-bold text-black">
-          Empowering India Through Hands-On STEM Learning
-        </h1>
-
-        <p className="text-xl mt-4 text-black">
-          Practical Learning for the Next Generation
-        </p>
-      </div>
-
-    </div>
+    <main>
+      <AboutHero />
+      <OurStory />
+      <VisionMission />
+      <WhyStem />
+      <TeamMembers />
+      <CtaBanner />
+    </main>
   );
 }
