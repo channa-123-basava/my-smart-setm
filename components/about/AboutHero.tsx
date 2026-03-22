@@ -1,94 +1,156 @@
+import Image from "next/image";
 
-"use client";
-
-export default function AboutHero() {
+export default function About() {
   return (
-    <section
-      className="relative overflow-hidden"
-      style={{
-        background: "linear-gradient(135deg, #f5f0e8 0%, #e8ede8 50%, #d4e8d4 100%)",
-        minHeight: "500px",
-      }}
-    >
-      {/* Grid overlay */}
-      <div
-        className="absolute inset-0 pointer-events-none z-0"
-        style={{
-          backgroundImage:
-            "linear-gradient(rgba(0,80,0,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(0,80,0,0.06) 1px, transparent 1px)",
-          backgroundSize: "36px 36px",
-        }}
-      />
+    <main className="min-h-screen bg-white">
 
-      <div
-        style={{
-          position: "relative",
-          zIndex: 10,
-          maxWidth: "1280px",
-          margin: "0 auto",
-          padding: "64px 40px",
-          display: "flex",
-          flexDirection: "row",
-          alignItems: "center",
-          gap: "40px",
-        }}
+      {/* Hero Section */}
+      <section
+        className="relative w-full overflow-hidden"
+        style={{ height: "656px" }}
       >
-        {/* Left: Text */}
-        <div style={{ width: "55%" }}>
-          <span
+
+        {/* Background gradient blurs */}
+        <div
+          className="absolute pointer-events-none"
+          style={{
+            left: 0, top: 0,
+            width: "100%", height: "96px",
+            background: "rgba(246,132,31,0.50)",
+            filter: "blur(127px)",
+            zIndex: 0,
+          }}
+        />
+        <div
+          className="absolute pointer-events-none"
+          style={{
+            left: 0, top: "305px",
+            width: "97%", height: "96px",
+            background: "rgba(25,111,172,0.50)",
+            filter: "blur(127px)",
+            zIndex: 0,
+          }}
+        />
+        <div
+          className="absolute pointer-events-none"
+          style={{
+            left: 0, top: "580px",
+            width: "99%", height: "96px",
+            background: "rgba(22,154,76,0.50)",
+            filter: "blur(127px)",
+            zIndex: 0,
+          }}
+        />
+
+        {/* Grid overlay */}
+        <div
+          className="absolute inset-0 pointer-events-none"
+          style={{
+            backgroundImage:
+              "linear-gradient(rgba(0,0,0,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(0,0,0,0.06) 1px, transparent 1px)",
+            backgroundSize: "40px 40px",
+            zIndex: 1,
+          }}
+        />
+
+        {/* Main content row */}
+        <div
+          className="absolute inset-0 flex flex-row justify-between items-center"
+          style={{ zIndex: 2, padding: "0 80px" }}
+        >
+
+          {/* LEFT: text block */}
+          <div
             style={{
-              display: "inline-block",
-              background: "#0E8C8C",
-              color: "#fff",
-              fontSize: "11px",
-              fontWeight: 700,
-              letterSpacing: "2px",
-              padding: "6px 14px",
-              borderRadius: "6px",
-              marginBottom: "24px",
-              textTransform: "uppercase",
+              width: "560px",
+              display: "flex",
+              flexDirection: "column",
+              gap: "24px",
             }}
           >
-            About Us
-          </span>
 
-          <h1
+            {/* ABOUT US pill */}
+            <div
+              style={{
+                display: "inline-flex",
+                alignSelf: "flex-start",
+                backgroundColor: "#169A4C",
+                borderRadius: "8px",
+                padding: "6px 14px",
+              }}
+            >
+              <span
+                style={{
+                  color: "#FFFFFF",
+                  fontSize: "16px",
+                  fontWeight: 600,
+                  fontFamily: "Inter, sans-serif",
+                  textTransform: "uppercase",
+                  lineHeight: "16px",
+                  letterSpacing: "0.05em",
+                }}
+              >
+                ABOUT US
+              </span>
+            </div>
+
+            {/* Heading */}
+            <h1
+              style={{
+                color: "#2C2B2B",
+                fontSize: "60px",
+                fontWeight: 600,
+                fontFamily: "Inter, sans-serif",
+                lineHeight: "56px",
+                margin: 0,
+              }}
+            >
+              Building India&apos;s Innovation Generation
+            </h1>
+
+            {/* Body text */}
+            <p
+              style={{
+                color: "#2C2B2B",
+                fontSize: "20px",
+                fontWeight: 400,
+                fontFamily: "Inter, sans-serif",
+                lineHeight: "24px",
+                margin: 0,
+                maxWidth: "520px",
+              }}
+            >
+              We design, install, and manage fully equipped STEM labs with
+              robotics, electronics, coding, curriculum, and a trained teacher
+              everything included.
+            </p>
+
+          </div>
+
+          {/* RIGHT: image card */}
+          <div
             style={{
-              fontSize: "52px",
-              fontWeight: 900,
-              lineHeight: 1.1,
-              color: "#1A3C5E",
-              marginBottom: "20px",
+              width: "452px",
+              height: "384px",
+              borderRadius: "20px",
+              overflow: "hidden",
+              flexShrink: 0,
+              background: "rgba(0,0,0,0.15)",
             }}
           >
-            Building India&apos;s<br />
-            Innovation Generation
-          </h1>
+            <Image
+              src="/about-hero.jpg"
+              alt="Students working on STEM projects"
+              width={452}
+              height={384}
+              style={{ width: "100%", height: "100%", objectFit: "cover" }}
+            />
+          </div>
 
-          <p style={{ fontSize: "16px", color: "#6b7280", lineHeight: 1.7, maxWidth: "420px" }}>
-            We design, install, and manage fully equipped STEM labs with
-            robotics, electronics, coding, curriculum, and a trained teacher —
-            everything included.
-          </p>
         </div>
 
-        {/* Right: Image */}
-        <div style={{ width: "45%", display: "flex", justifyContent: "flex-end" }}>
-          <img
-            src="/about-hero.png"
-            alt="STEM Lab"
-            style={{
-              width: "100%",
-              maxWidth: "420px",
-              height: "320px",
-              borderRadius: "16px",
-              objectFit: "cover",
-              boxShadow: "0 20px 40px rgba(0,0,0,0.15)",
-            }}
-          />
-        </div>
+      </section>
 
-      </div>
-    </section>
+    </main>
   );
 }
